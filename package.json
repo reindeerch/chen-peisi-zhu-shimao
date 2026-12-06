@@ -11,7 +11,11 @@
   },
   "name": "chen-peisi-zhu-shimao",
   "overrides": {
-    "@prisma/orm-postgres": "8.0.0-rc.25"
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "effect": "4.1.4"
   },
   "private": true,
   "scripts": {
@@ -19,5 +23,8 @@
     "start": "node dist/server/entry.mjs"
   },
   "type": "module",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "dependencies": {
+    "effect": "4.1.4"
+  }
 }
