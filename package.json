@@ -1,1 +1,23 @@
-{"description":"陈佩斯与朱时茂合作作品 · 黄金搭档 1984—2020 — static site served by a plain Node server on Prisma Compute","devDependencies":{"@prisma/composer":"^0.41.2","@prisma/composer-prisma-cloud":"^0.41.2","@types/pg":"^8.23.1","pg":"^8.23.1","prisma":"^8.0.0-rc.40","temporal-polyfill":"^1.0.9"},"name":"chen-peisi-zhu-shimao","private":true,"scripts":{"build":"node scripts/build.mjs","start":"node dist/server/entry.mjs"},"type":"module","version":"1.0.0"}
+{
+  "description": "陈佩斯与朱时茂合作作品 · 黄金搭档 1984–2020 — static site served by a plain Node server on Prisma Compute",
+  "devDependencies": {
+    "@prisma/composer": "^0.41.2",
+    "@prisma/composer-prisma-cloud": "^0.41.2",
+    "@prisma/orm-postgres": "8.0.0-rc.28",
+    "@types/pg": "^8.23.1",
+    "pg": "^8.23.1",
+    "prisma": "8.0.0-rc.40",
+    "temporal-polyfill": "^1.0.9"
+  },
+  "name": "chen-peisi-zhu-shimao",
+  "overrides": {
+    "@prisma/orm-postgres": "8.0.0-rc.28"
+  },
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node dist/server/entry.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
