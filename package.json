@@ -6,7 +6,7 @@
     "@prisma/orm-postgres": "8.0.0-rc.25",
     "@types/pg": "^8.23.1",
     "pg": "^8.23.1",
-    "prisma": "8.0.0-rc.40",
+    "prisma": "8.0.0-rc.36",
     "temporal-polyfill": "^1.0.9"
   },
   "name": "chen-peisi-zhu-shimao",
